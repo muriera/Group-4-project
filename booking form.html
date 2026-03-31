@@ -1,0 +1,67 @@
+<html>
+<head>
+<title>Bookong form </title>
+</head>
+
+<style>
+.container{
+    width:800px;
+    margin:auto;
+    border:3px solid black;
+    padding:20px;
+    background:white;
+}
+
+h1{
+  color:red;
+  text-decoration:underline;
+}
+</style>
+
+<body>
+
+<div class="container">
+<h1>Fill In The Booking Form</h1>
+
+<form action="" method="POST">
+
+<label for="name">First name:</label>
+<input type="text" id="name" name="name" placeholder="Enter your first name"><br>
+<label for="name">Second name:</label>
+<input type="text" id="name" name="name" placeholder="Enter your second name"></br><br><br>
+
+<label for="year">Which year do you want to visit</label>
+<select id="year" name="year">
+<option value="2026">2026<option>
+<option value="2027">2027<option>
+<option value="2028">2028<option>
+</select><br><br>
+
+<label for="semester">How many days?</label>
+<select id="semester" name="semester">
+<option value="One semester">One</option>
+<option value="Tri semester">More than one</option>
+</select><br><br>
+
+<label for="gender">Gender</label><br>
+<input type="radio" name="gender" value="Male">Male<br>
+<input type="radio" name="gender" value="Female">Female<br><br>
+
+<label for="unit">Activities you want</label><br>
+<input type="checkbox" name="unit" value="APT1040">Watching Animals<br>
+<input type="checkbox" name="unit" value="IST1040">Trying Maasai food<br>
+<input type="checkbox" name="unit" value="SUS1010">Just Booking Hotel<br><br>
+
+<label for="message">Give detalis of when you want to come and how mana you will be</label><br>
+<textarea id="message" name="message" rows="4" cols="40"></textarea><br>
+
+<input type="submit" value="submit">
+<input type="reset" value="reset">
+
+
+</form>
+</div>
+
+</body>
+</tr>
+</html>
